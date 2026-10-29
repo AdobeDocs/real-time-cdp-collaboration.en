@@ -113,7 +113,7 @@ Expiration or revocation does not remove audience data already delivered to a de
 
 ## Next steps {#next-steps}
 
-Use the related guides to manage audience access and destinations.
+After you activate audiences, use the following guides to manage destinations or review collaborator connections.
 
-* [Manage virtual audience access](/help/guide/setup/virtual-audience-access.md#manage-audience-access)
 * [Configure and manage cloud storage destinations](/help/guide/destinations/manage-destinations.md)
+* [Manage collaborator connections](/help/guide/connect/manage-connections.md)

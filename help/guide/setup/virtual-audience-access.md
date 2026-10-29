@@ -4,15 +4,14 @@ description: Learn how to share virtual audiences, find audiences shared with yo
 ---
 # Virtual audience access (audience grants) for RMN - Beta {#virtual-audience-access}
 
-Use virtual audience access in [!DNL Adobe Real-Time CDP Collaboration] to share audiences with connected partners without transferring ownership. You grant access through a persistent reference to your audience. No audience data moves when you share.
+To share audiences with connected partners, use virtual audience access in [!DNL Adobe Real-Time CDP Collaboration]. An audience grant gives the partner access to the full audience population through a persistent reference. You retain ownership, and no audience data moves when you grant access.
 
-If you receive a shared audience, use the audience from your inventory within the granted permissions. For example, a retail media network (RMN) can share audiences with advertisers for audience building and activation.
+To use a shared audience, find the virtual audience in your inventory. Use the audience for activation or audience building within the grant permissions. For example, a retail media network (RMN) can grant advertisers access for audience building and activation.
 
-For audience concepts and sourcing workflows, see [Audiences in Adobe Real-Time CDP Collaboration](/help/guide/setup/audiences-overview.md).
 
 ## Audience access concepts {#audience-access-concepts}
 
-Use these terms to understand what you share and how a partner can use the audience.
+To understand what you share and how a partner can use the audience, review the following terms.
 
 | Term | Description |
 |---|---|
@@ -37,7 +36,7 @@ Before you grant or use virtual audience access, confirm that you meet the follo
 
 * For virtual audience grants, establish an active [connection with your collaborator](/help/guide/connect/establishing-connections.md).
 * If you provide an audience, confirm that the audience is available to share.
-* If you receive an audience, review the grant permissions to confirm the actions available to you.
+* To confirm which actions are available, review the grant permissions for audiences shared with you.
 
 The **[!UICONTROL Share audiences]** dialog displays the following permissions. Both permissions are selected and unavailable for editing.
 
@@ -60,25 +59,25 @@ As a provider, grant a connected partner access to the full population of select
    ![The Virtual audiences tab shows To FrameSix Media selected and the Grant access option.](../../assets/setup/virtual-audience-access/grant-access.png)
    
 
-2. Select **[!UICONTROL Grant access]** to open the **[!UICONTROL Share audiences]** dialog.
-3. In **[!UICONTROL Audiences]**, choose the audiences from **[!UICONTROL Select audiences]** or select **[!UICONTROL Browse audiences]**.
+1. To open the **[!UICONTROL Share audiences]** dialog, select **[!UICONTROL Grant access]**.
+1. In **[!UICONTROL Audiences]**, choose the audiences from **[!UICONTROL Select audiences]** or select **[!UICONTROL Browse audiences]**.
 
    The selected audiences appear in the dialog. Your organization retains ownership and management of the audiences.
 
-4. Review the displayed permissions in **[!UICONTROL Permission]**.
+1. Review the displayed permissions in **[!UICONTROL Permission]**.
 
    * Direct activation permission: The partner can activate virtual audiences to their own destinations.
    * **[!UICONTROL Build new audience]**: The partner can use virtual audiences to build new audiences.
 
    Both permissions are selected and unavailable for editing.
 
-5. In **[!UICONTROL Access duration]**, use **[!UICONTROL Duration]** to choose how long the partner has access.
+1. To set how long the partner has access, choose an option from **[!UICONTROL Duration]** in **[!UICONTROL Access duration]**.
 
-   Select **[!UICONTROL Always]** for access without an expiration date, or specify a date for time-limited access.
+   For access without an expiration date, select **[!UICONTROL Always]**. For time-limited access, specify a date.
 
    ![The Share audiences dialog shows a selected audience, selected permissions, and Duration set to Always.](../../assets/setup/virtual-audience-access/share-audiences.png)
 
-6. Review the selected audiences, permissions, and access duration, then select **[!UICONTROL Grant access]**.
+1. Review the selected audiences, permissions, and access duration, then select **[!UICONTROL Grant access]**.
 
 The **[!UICONTROL Virtual audiences]** tab lists the shared audiences with their status, identity count, access duration, permissions, and description.
 
@@ -92,7 +91,7 @@ As a recipient, find shared audiences in the **[!UICONTROL Virtual audiences]** 
 
 ### Find shared audiences {#find-shared-audiences}
 
-Open the provider connection to review shared audiences and access details.
+To review shared audiences and access details, open the provider connection.
 
 1. Navigate to the **[!UICONTROL Connect]** workspace and open the provider connection.
 1. Select **[!UICONTROL Virtual audiences]**, then select the option for audiences shared by the provider.
@@ -121,7 +120,7 @@ For direct activation of a virtual audience, confirm that the grant meets these 
 
 {style="table-layout:auto"}
 
-Use the standalone **[!UICONTROL Activate]** page to send an eligible audience to a destination. You do not need a project.
+To send an eligible audience to a destination, use the standalone **[!UICONTROL Activate]** page. You do not need a project.
 
 For instructions, see [Activate audiences directly (Beta)](/help/guide/destinations/direct-audience-activation.md).
 
@@ -150,13 +149,13 @@ Collaboration checks for expired grants hourly. When Collaboration marks a grant
 
 ### Revoke access {#revoke-access}
 
-Revoke an active or expired grant to remove virtual access immediately.
+To remove virtual access immediately, revoke the active or expired grant.
 
 ![The Revoke access dialog warns that the partner will lose access to the shared audience. The Revoke access option is highlighted.](/help/assets/setup/virtual-audience-access/revoke-virtual-access.png)
 
 ## Next steps {#next-steps}
 
-Use these guides to source audiences and manage collaborator connections.
+After you grant or receive audience access, use the following guides to prepare for activation or manage collaborator connections.
 
-* [Source and manage audiences](/help/guide/setup/onboard-audiences.md)
+* [Configure and manage cloud storage destinations](/help/guide/destinations/manage-destinations.md)
 * [Manage collaborator connections](/help/guide/connect/manage-connections.md)
