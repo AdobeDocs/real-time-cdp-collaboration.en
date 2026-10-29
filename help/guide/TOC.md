@@ -29,6 +29,7 @@ user-guide-description: Adobe Real-Time CDP Collaboration enables seamless and s
     * [Configure Snowflake for audience sourcing](./setup/configure-snowflake-audience-sourcing.md)
     * [Configure Databricks Delta Share for Audience Sourcing](./setup/configure-databricks-audience-sourcing.md)
     * [Configure Adobe Audience Manager for audience sourcing](./setup/configure-aam-audience-sourcing.md)
+  * {hide-from-toc} [Audience access and grants](./setup/virtual-audience-access.md)
   * [Manage data connections](./setup/manage-data-connection.md)
   * [Track your credit consumption activity](/help/guide/setup/my-activity.md)
   * {hide-from-toc} [Identity crosswalks](./setup/identity-crosswalk.md)
@@ -66,6 +67,7 @@ user-guide-description: Adobe Real-Time CDP Collaboration enables seamless and s
   * [Configure and manage cloud storage destinations](./destinations/manage-destinations.md)
   * [Cloud storage destination requirements](./destinations/cloud-storage-destination-requirements.md)
   * [Configure Adobe Experience Platform as a destination](./destinations/experience-platform.md)
+  * {hide-from-toc} [Activate audiences directly (1P)](./destinations/direct-audience-activation.md)
 * Permissions {#permissions}
   * [Overview](/help/guide/permissions/overview.md)
   * [Manage user access](./permissions/manage-user-access.md)
