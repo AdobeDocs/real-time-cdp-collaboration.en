@@ -8,7 +8,6 @@ To share audiences with connected partners, use virtual audience access in [!DNL
 
 To use a shared audience, find the virtual audience in your inventory. Use the audience for activation or audience building within the grant permissions. For example, a retail media network (RMN) can grant advertisers access for audience building and activation.
 
-
 ## Audience access concepts {#audience-access-concepts}
 
 To understand what you share and how a partner can use the audience, review the following terms.
