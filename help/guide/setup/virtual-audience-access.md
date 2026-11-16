@@ -1,8 +1,9 @@
 ---
 title: Virtual Audience Access (Audience Grants) for RMN - Beta
 description: Learn how to share virtual audiences, find audiences shared with you, and manage permissions, access duration, and revocation in Real-Time CDP Collaboration.
+badgeBeta: label="Beta" type="Informative"
 ---
-# Virtual audience access (audience grants) for RMN - Beta {#virtual-audience-access}
+# Virtual audience access (audience grants) for RMN {#virtual-audience-access}
 
 To share audiences with connected partners, use virtual audience access in [!DNL Adobe Real-Time CDP Collaboration]. An audience grant gives the partner access to the full audience population through a persistent reference. You retain ownership, and no audience data moves when you grant access.
 
@@ -13,7 +14,7 @@ To use a shared audience, find the virtual audience in your inventory. Use the a
 To understand what you share and how a partner can use the audience, review the following terms.
 
 | Term | Description |
-|---|---|
+| --- | --- |
 | Provider | The organization that owns the audience and controls access. |
 | Recipient | The connected partner that receives access to the audience. |
 | Grant | Access to a shared audience, including permitted uses and access duration. |
@@ -40,7 +41,7 @@ Before you grant or use virtual audience access, confirm that you meet the follo
 The **[!UICONTROL Share audiences]** dialog displays the following permissions. Both permissions are selected and unavailable for editing.
 
 | Audience permission | Permitted use |
-|---|---|
+| --- | --- |
 | Direct activation | Activate a shared audience to a destination without a project when the audience meets the activation requirements. |
 | [!UICONTROL Build new audience] | Use a shared audience as an input when building audiences. |
 
@@ -48,35 +49,29 @@ The **[!UICONTROL Share audiences]** dialog displays the following permissions. 
 
 ## Share an audience {#share-an-audience}
 
-As a provider, grant a connected partner access to the full population of selected audiences. Review the permitted uses and set the access duration before you grant access. Sharing does not activate the audiences.
+To give a connected partner access to selected audiences, grant access to the full population and set the permitted uses and duration. Granting access does not activate the audiences. 
 
-1. Navigate to the **[!UICONTROL Connect]** workspace and open the recipient connection.
-1. Select **[!UICONTROL Virtual audiences]**, then select the option for audiences you share with the partner.
+First, open the **[!UICONTROL Connect]** workspace and the recipient connection. 
 
-   The option includes the partner name. In this example, select **[!UICONTROL To FrameSix Media]**.
+Next, select **[!UICONTROL Virtual audiences]** and choose the option for audiences you share with the partner.
 
-   ![The Virtual audiences tab shows To FrameSix Media selected and the Grant access option.](../../assets/setup/virtual-audience-access/grant-access.png)
-   
+The option includes the partner name. In this example, select **[!UICONTROL To FrameSix Media]**.
 
-1. To open the **[!UICONTROL Share audiences]** dialog, select **[!UICONTROL Grant access]**.
-1. In **[!UICONTROL Audiences]**, choose the audiences from **[!UICONTROL Select audiences]** or select **[!UICONTROL Browse audiences]**.
+![The Virtual audiences tab shows To FrameSix Media selected and the Grant access option.](../../assets/setup/virtual-audience-access/grant-access.png)
 
-   The selected audiences appear in the dialog. Your organization retains ownership and management of the audiences.
+Then, select **[!UICONTROL Grant access]** to open the **[!UICONTROL Share audiences]** dialog.
 
-1. Review the displayed permissions in **[!UICONTROL Permission]**.
+In **[!UICONTROL Audiences]**, choose audiences from **[!UICONTROL Select audiences]** or select **[!UICONTROL Browse audiences]**.
 
-   * Direct activation permission: The partner can activate virtual audiences to their own destinations.
-   * **[!UICONTROL Build new audience]**: The partner can use virtual audiences to build new audiences.
+The selected audiences appear in the dialog. Your organization retains ownership and management of the audiences.
 
-   Both permissions are selected and unavailable for editing.
+Next, review the displayed permissions in **[!UICONTROL Permission]**. Direct activation permission lets the partner activate virtual audiences to their own destinations. **[!UICONTROL Build new audience]** lets the partner use virtual audiences to build new audiences. Both permissions are selected and unavailable for editing.
 
-1. To set how long the partner has access, choose an option from **[!UICONTROL Duration]** in **[!UICONTROL Access duration]**.
+Then, choose an option from **[!UICONTROL Duration]** in **[!UICONTROL Access duration]** to set how long the partner has access. Select **[!UICONTROL Always]** for access without an expiration date, or specify a date for time-limited access.
 
-   For access without an expiration date, select **[!UICONTROL Always]**. For time-limited access, specify a date.
+![The Share audiences dialog shows a selected audience, selected permissions, and Duration set to Always.](../../assets/setup/virtual-audience-access/share-audiences.png)
 
-   ![The Share audiences dialog shows a selected audience, selected permissions, and Duration set to Always.](../../assets/setup/virtual-audience-access/share-audiences.png)
-
-1. Review the selected audiences, permissions, and access duration, then select **[!UICONTROL Grant access]**.
+Finally, review the selected audiences, permissions, and access duration, then select **[!UICONTROL Grant access]**.
 
 The **[!UICONTROL Virtual audiences]** tab lists the shared audiences with their status, identity count, access duration, permissions, and description.
 
@@ -90,14 +85,13 @@ As a recipient, find shared audiences in the **[!UICONTROL Virtual audiences]** 
 
 ### Find shared audiences {#find-shared-audiences}
 
-To review shared audiences and access details, open the provider connection.
+To find audiences shared by a provider and review their access details, open the provider connection. First, open the **[!UICONTROL Connect]** workspace and the provider connection. 
 
-1. Navigate to the **[!UICONTROL Connect]** workspace and open the provider connection.
-1. Select **[!UICONTROL Virtual audiences]**, then select the option for audiences shared by the provider.
+Next, select **[!UICONTROL Virtual audiences]** and choose the option for audiences shared by the provider.
 
-   The option includes the provider name. In this example, select **[!UICONTROL From FrameSix Media]**.
+The option includes the provider name. In this example, select **[!UICONTROL From FrameSix Media]**.
 
-1. Review the shared audiences and their access details.
+Finally, review the shared audiences and their access details.
 
 ![The Virtual audiences tab shows an audience shared by FrameSix Media. The table lists its status, access duration, and permissions.](/help/assets/setup/virtual-audience-access/virtual-audience-access-shared-with-me.png)
 
@@ -112,18 +106,18 @@ The new audience belongs to you. The provider retains ownership of the source au
 For direct activation of a virtual audience, confirm that the grant meets these conditions.
 
 | Requirement | Condition |
-|---|---|
+| --- | --- |
 | Sharing type | Full Population |
 | Audience permission | You have direct activation permission for the audience. |
 | Grant status | Active. Access is indefinite or within the specified date range. |
 
 {style="table-layout:auto"}
 
-To send an eligible audience to a destination, use the standalone **[!UICONTROL Activate]** page. You do not need a project.
+To send an eligible audience to a destination, use the **[!UICONTROL Activate]** page. You do not need a project.
 
-For instructions, see [Activate audiences directly (Beta)](/help/guide/destinations/direct-audience-activation.md).
+For more information, see [Activate audiences directly (Beta)](/help/guide/destinations/direct-audience-activation.md).
 
-If an audience does not meet the requirements, you cannot select the audience for direct activation. The audience is either hidden or unavailable with a reason. Collaboration checks eligibility again on every scheduled activation run.
+If an audience does not meet the requirements, you cannot select the audience for direct activation. Collaboration checks eligibility again on every scheduled activation run.
 
 ## Manage audience access {#manage-audience-access}
 
@@ -134,7 +128,7 @@ As a provider, you control how long access lasts. Only you can change the grant 
 Choose an access duration when you create the grant.
 
 | Duration | Behavior |
-|---|---|
+| --- | --- |
 | [!UICONTROL Always] | Access has no automatic expiration. You can revoke the grant. |
 | Date range | Access lasts for the specified date range. Collaboration processes expiration hourly. |
 
