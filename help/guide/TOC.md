@@ -31,6 +31,7 @@ user-guide-description: Adobe Real-Time CDP Collaboration enables seamless and s
     * [Configure Adobe Audience Manager for audience sourcing](./setup/configure-aam-audience-sourcing.md)
   * {hide-from-toc} [Audience access and grants](./setup/virtual-audience-access.md)
   * [Manage data connections](./setup/manage-data-connection.md)
+  * [Set up and manage identity resolution](./setup/identity-resolution.md)
   * [Track your credit consumption activity](/help/guide/setup/my-activity.md)
   * {hide-from-toc} [Identity crosswalks](./setup/identity-crosswalk.md)
   * [Add and manage measurement data](./setup/onboard-measurement-data.md)
@@ -62,6 +63,7 @@ user-guide-description: Adobe Real-Time CDP Collaboration enables seamless and s
   * Advertising platform connections {#ad-platform-connections}
     * [Amazon Marketing Cloud](/help/guide/collaborate/advertising-platforms/amc.md)
     * [Create AMC measurement reports](./collaborate/advertising-platforms/amc-measure.md)
+    * {hide-from-toc} [The Trade Desk profile enrichment (Alpha)](./collaborate/advertising-platforms/trade-desk-profile-enrichment.md)
 * Destinations {#destinations}
   * [Overview](/help/guide/destinations/overview.md)
   * [Configure and manage cloud storage destinations](./destinations/manage-destinations.md)
