@@ -43,22 +43,22 @@ The grant must meet each condition to support direct activation.
 
 | Requirement | Condition |
 | --- | --- |
-| Sharing type | **[!UICONTROL Full Population]** |
 | Audience permission | The grant includes direct activation permission. |
-| Scope | The grant applies to the connection, not a single project. |
 | Access duration | The grant is active, either indefinitely or within the specified date range. |
 
 {style="table-layout:auto"}
+
+The separate **[!UICONTROL Build new audience]** permission lets you use a shared audience for cohort audience creation. You do not need this permission for direct activation.
 
 ### Destination field mappings {#review-destination-field-mappings}
 
 Direct activation uses the match-key mappings configured for your destination. You do not select match keys during activation.
 
-To configure cloud storage destination mappings, see [Map fields during destination setup](/help/guide/destinations/manage-destinations.md#map-fields).
+To configure destinations, see [destinations overview](../destinations/overview.md).
 
 ## Start direct activation {#start-direct-activation}
 
-To activate audiences directly, start from a configured destination or from the activated-audiences list.
+Start from a configured destination or the activated-audiences list. Adobe Experience Platform destinations do not support first-party activation.
 
 ### Start from a destination {#start-from-a-destination}
 
@@ -78,11 +78,9 @@ The workflow opens without a destination selected. Then continue with [Configure
 
 ## Configure the activation {#configure-the-activation}
 
-To configure an activation, choose the audiences, destination, and schedule. All audiences in one activation use the same destination and schedule. First, browse your own audiences or audiences shared with you, then select the audiences to activate. Next, use the selected destination or choose a configured destination if none is selected. The workflow uses the [existing destination mappings](#review-destination-field-mappings). Finally, choose when to run the activation.
+Select one audience per activation from your own audiences or audiences shared with you. Use the preselected destination, or choose a configured destination if none is selected. The workflow applies the [existing mappings](#review-destination-field-mappings) configured for that destination.
 
-Before submitting, review the selected audiences, destination, and schedule.
-
-The activation uses the audiences, destination, and schedule you select. For recurring activations, the system checks grant eligibility before each scheduled run.
+Choose when to run the activation, then review the selected audience, destination, and schedule before submitting.
 
 ## Access changes and scheduled runs {#access-changes-and-scheduled-runs}
 
