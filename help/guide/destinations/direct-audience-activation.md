@@ -100,5 +100,5 @@ Expiration or revocation does not remove audience data already delivered to a de
 
 After you activate audiences, use these guides to manage destinations or collaborator connections.
 
-* [Configure and manage cloud storage destinations](/help/guide/destinations/manage-destinations.md)
+* [Configure and manage destinations](/help/guide/destinations/manage-destinations.md)
 * [Manage collaborator connections](/help/guide/connect/manage-connections.md)

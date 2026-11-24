@@ -156,5 +156,5 @@ To remove virtual access immediately, revoke the active or expired grant.
 
 After you grant or receive audience access, use the following guides to prepare for activation or manage collaborator connections.
 
-* [Configure and manage cloud storage destinations](/help/guide/destinations/manage-destinations.md)
+* [Configure and manage destinations](/help/guide/destinations/manage-destinations.md)
 * [Manage collaborator connections](/help/guide/connect/manage-connections.md)
