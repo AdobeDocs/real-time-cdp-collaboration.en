@@ -1,6 +1,7 @@
 ---
 title: Set Up Account-Based Role Access
 description: Learn how to create a role for a specific account in Adobe Real-Time CDP Collaboration. Assign users to the role so each team can access the right account.
+hide: true
 ---
 
 # Set up account-based role access
