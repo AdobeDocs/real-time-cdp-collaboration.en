@@ -74,6 +74,7 @@ user-guide-description: Adobe Real-Time CDP Collaboration enables seamless and s
   * [Overview](/help/guide/permissions/overview.md)
   * [Manage user access](./permissions/manage-user-access.md)
   * [Manage roles](./permissions/manage-roles.md)
+  * {hide-from-toc} [Set up account-based role access](./permissions/account-based-role-access.md)
 * Reference {#reference}
   * [Common questions and troubleshooting tips](./faqs/common-questions.md)
   * {hide-from-toc} [Glossary](./glossary.md)
