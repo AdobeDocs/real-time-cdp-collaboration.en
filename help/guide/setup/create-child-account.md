@@ -24,15 +24,15 @@ Identify an existing Collaboration account in your organization to use as the pa
 
 ## Create a child account {#create-a-child-account}
 
-To create a child account, first open the [account setup workflow](/help/guide/setup/onboard-account.md#set-up-account). In **[!UICONTROL Details]**, enter an **[!UICONTROL Account name]** and select the **[!UICONTROL Role]** and **[!UICONTROL Industry]**.
+Open the [account setup workflow](/help/guide/setup/onboard-account.md#set-up-account). In **[!UICONTROL Details]**, enter an **[!UICONTROL Account name]** and select the **[!UICONTROL Role]** and **[!UICONTROL Industry]**.
 
 Next, select the account you identified from **[!UICONTROL Parent account]**.
 
 ![The Details step of Set up account shows an existing account selected in the Parent account field.](../../assets/setup/create-child-account/select-parent-account.png)
 
-You do not need to configure match keys for the child account. After you select a parent, the **[!UICONTROL Match keys]** step no longer appears because the child account inherits the parent account match keys.
+You do not need to configure match keys. The **[!UICONTROL Match keys]** step disappears after you select a parent. When you create the child account, the child inherits match keys and use cases from the parent.
 
-Complete the remaining required account details. Finally, select **[!UICONTROL Complete]**. A notification confirms that you created the account.
+Complete the remaining required account details, then select **[!UICONTROL Complete]**. A confirmation dialog confirms that the child account was created successfully.
 
 ![The My account tab displays the new child account profile and the Account created successfully notification.](../../assets/setup/create-child-account/child-account-created.png)
 
@@ -55,10 +55,6 @@ Next, open **[!UICONTROL Connect]** and select **[!UICONTROL My connections]**. 
 ![The Existing connections section in the parent account shows the child account card with an Active status and the View connection action.](../../assets/setup/create-child-account/child-account-in-existing-connections.png)
 
 Select **[!UICONTROL View connection]** to open the connection details.
-
-## Match keys and use cases {#match-keys-and-use-cases}
-
-When you create a child account, the account inherits match keys and use cases from its parent. Match keys help match audience profiles, and use cases determine which collaboration activities the account supports.
 
 ## Known limitations {#known-limitations}
 
