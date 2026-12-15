@@ -10,7 +10,7 @@ Connect a new account to an existing account in Real-Time CDP Collaboration by s
 
 ## Account relationships {#account-relationship-concepts}
 
-Each child account has only one parent. When you create a child account, Collaboration automatically connects it to the parent account you selected. Parent and child describe the relationship between accounts, not their roles as advertisers or publishers.
+When you create a child account, Collaboration automatically connects it to the parent account you selected. Parent and child describe the relationship between accounts, not their roles as advertisers or publishers.
 
 In a typical retail media network setup, the network uses a publisher account as the parent. The brands use advertiser accounts as children.
 
@@ -20,7 +20,7 @@ Confirm that your organization has access to child account creation. This featur
 
 Make sure you can open the account setup workflow in Collaboration. For general access guidance, see the [access control overview](/help/guide/permissions/overview.md).
 
-Identify an existing Collaboration account in your organization to use as the parent. You can select any collaborator type, but a child account cannot serve as a parent.
+Identify an existing Collaboration account in your organization to use as the parent. You can select any collaborator type, subject to the [known limitations](#known-limitations).
 
 ## Create a child account {#create-a-child-account}
 
@@ -58,8 +58,12 @@ Select **[!UICONTROL View connection]** to open the connection details.
 
 ## Known limitations {#known-limitations}
 
-Be aware of the following limitations when working with child accounts:
+The following limits apply when you create a child account or manage its relationship:
 
+* You cannot use a child account as the parent of another child account.
+* Each child account can have only one parent account.
+* You cannot convert an existing account to a child account by assigning it to a parent.
+* You cannot remove the parent relationship from a child account.
 
 ## Next steps {#next-steps}
 
