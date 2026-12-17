@@ -17,6 +17,7 @@ user-guide-description: Adobe Real-Time CDP Collaboration enables seamless and s
 * Set Up {#setup}
   * [Overview of setup section](./setup/setup-overview.md)
   * [Onboard and manage your account](./setup/onboard-account.md)
+  * {hide-from-toc} [Parent and child accounts](./setup/create-child-account.md)
   * {hide-from-toc} [Audiences overview](./setup/audiences-overview.md)
   * Source and manage audiences {#source-audiences}
     * [Sources overview](./setup/source-overview.md)
