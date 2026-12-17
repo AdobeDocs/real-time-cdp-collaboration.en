@@ -2,6 +2,7 @@
 title: Parent and Child Accounts
 description: Create a child account in Real-Time CDP Collaboration by selecting a parent during setup.
 badgeBeta: label="Beta" type="Informative"
+hide: true
 ---
 
 # Parent and child accounts {#parent-and-child-accounts}
